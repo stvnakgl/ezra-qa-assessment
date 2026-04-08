@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+dist/
+
+# Test reports
+reports/
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store

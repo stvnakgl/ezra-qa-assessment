@@ -1,0 +1,22 @@
+{
+  "name": "ezra-qa-assessment",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "HEADED=true cucumber-js",
+    "test:smoke": "cucumber-js --tags '@smoke'",
+    "test:regression": "cucumber-js --tags '@regression'",
+    "test:payment": "cucumber-js --tags '@payment-failure'",
+    "test:happy": "cucumber-js --tags '@happy-path'",
+    "test:ui": "cucumber-js --format html:reports/cucumber-report.html",
+    "test:debug": "PWDEBUG=1 cucumber-js",
+    "report": "open reports/cucumber-report.html"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "@playwright/test": "^1.44.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
